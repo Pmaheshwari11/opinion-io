@@ -1,0 +1,203 @@
+:root {
+  --loader-color: #ff9130; /* Your primary orange accent */
+  --loader-color-faint: rgba(255, 145, 48, 0.2);
+  --loader-size: 10px;
+  --loader-spacing: 15px;
+}
+
+/**
+ * ==============================================
+ * Dot Typing (Cleanest for AI interfaces)
+ * ==============================================
+ */
+.dot-typing {
+  position: relative;
+  left: -9999px;
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  color: var(--loader-color);
+  box-shadow:
+    9984px 0 0 0 var(--loader-color),
+    9999px 0 0 0 var(--loader-color),
+    10014px 0 0 0 var(--loader-color);
+  animation: dot-typing 1.5s infinite linear;
+}
+
+@keyframes dot-typing {
+  0% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+  16.667% {
+    box-shadow:
+      9984px -10px 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+  33.333% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+  50% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px -10px 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+  66.667% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+  83.333% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px -10px 0 0 var(--loader-color);
+  }
+  100% {
+    box-shadow:
+      9984px 0 0 0 var(--loader-color),
+      9999px 0 0 0 var(--loader-color),
+      10014px 0 0 0 var(--loader-color);
+  }
+}
+
+/**
+ * ==============================================
+ * Dot Flashing
+ * ==============================================
+ */
+.dot-flashing {
+  position: relative;
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  color: var(--loader-color);
+  animation: dot-flashing 1s infinite linear alternate;
+  animation-delay: 0.5s;
+}
+.dot-flashing::before,
+.dot-flashing::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+}
+.dot-flashing::before {
+  left: calc(-1 * var(--loader-spacing));
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  color: var(--loader-color);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 0s;
+}
+.dot-flashing::after {
+  left: var(--loader-spacing);
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  color: var(--loader-color);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 1s;
+}
+
+@keyframes dot-flashing {
+  0% {
+    background-color: var(--loader-color);
+  }
+  50%,
+  100% {
+    background-color: var(--loader-color-faint);
+  }
+}
+
+/**
+ * ==============================================
+ * Dot Elastic
+ * ==============================================
+ */
+.dot-elastic {
+  position: relative;
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  color: var(--loader-color);
+  animation: dot-elastic 1s infinite linear;
+}
+.dot-elastic::before,
+.dot-elastic::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+}
+.dot-elastic::before {
+  left: calc(-1 * var(--loader-spacing));
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  animation: dot-elastic-before 1s infinite linear;
+}
+.dot-elastic::after {
+  left: var(--loader-spacing);
+  width: var(--loader-size);
+  height: var(--loader-size);
+  border-radius: 5px;
+  background-color: var(--loader-color);
+  animation: dot-elastic-after 1s infinite linear;
+}
+
+@keyframes dot-elastic-before {
+  0% {
+    transform: scale(1, 1);
+  }
+  25% {
+    transform: scale(1, 1.5);
+  }
+  50% {
+    transform: scale(1, 0.67);
+  }
+  75%,
+  100% {
+    transform: scale(1, 1);
+  }
+}
+@keyframes dot-elastic {
+  0%,
+  25% {
+    transform: scale(1, 1);
+  }
+  50% {
+    transform: scale(1, 1.5);
+  }
+  75%,
+  100% {
+    transform: scale(1, 1);
+  }
+}
+@keyframes dot-elastic-after {
+  0%,
+  50% {
+    transform: scale(1, 1);
+  }
+  75% {
+    transform: scale(1, 1.5);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}

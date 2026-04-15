@@ -1,0 +1,114 @@
+.bot-chat-wrapper {
+  background: linear-gradient(145deg, #161616, #0f0f0f);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.5s ease;
+}
+
+.bot-chat-wrapper.typing-done {
+  border-color: rgba(255, 145, 48, 0.2);
+}
+
+.bot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.bot-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bot-avatar-mini {
+  width: 24px;
+  height: 24px;
+}
+
+.bot-name-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ff9130;
+}
+
+.sentiment-chip {
+  font-size: 0.65rem;
+  background: rgba(0, 242, 254, 0.1);
+  color: #00f2fe;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 242, 254, 0.2);
+}
+
+.rich-text {
+  font-family: "Inter", sans-serif;
+  color: #d1d1d1;
+}
+
+.text-para {
+  line-height: 1.6;
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+.list-item {
+  margin-left: 18px;
+  margin-bottom: 8px;
+  list-style-type: "— ";
+  color: #e0e0e0;
+}
+
+.rich-text strong {
+  color: #fff;
+  background: rgba(255, 145, 48, 0.15);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+/* Visualization Styling */
+.analysis-viz {
+  margin-top: 32px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  animation: slideUpFade 0.8s ease forwards;
+}
+
+.viz-header h4 {
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 40px 0;
+  color: #555;
+  font-size: 0.9rem;
+}

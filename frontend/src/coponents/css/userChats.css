@@ -1,0 +1,68 @@
+.user-chat-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.avatar-wrapper {
+  flex-shrink: 0;
+}
+
+.user-chat-item .avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%; /* Circular for users is a nice distinction from bots */
+  background: #2a2a2a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 4px;
+}
+
+.user-chat-item .message-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-chat-item .author-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #888;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.user-bubble {
+  background-color: rgba(255, 255, 255, 0.05); /* Very subtle glass look */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 12px 18px;
+  border-radius: 4px 18px 18px 18px; /* Square top-left looks like a tail */
+  max-width: fit-content;
+}
+
+.user-bubble p {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #ffffff;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+  .user-chat-item {
+    gap: 12px;
+  }
+
+  .user-chat-item .avatar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .user-bubble {
+    padding: 10px 14px;
+  }
+
+  .user-bubble p {
+    font-size: 0.95rem;
+  }
+}

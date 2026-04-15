@@ -1,0 +1,97 @@
+.input-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.search-bar {
+  width: 100%;
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px; /* Pill shape */
+  display: flex;
+  align-items: center;
+  padding: 8px 12px 8px 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Subtle glow when typing */
+.search-bar:focus-within {
+  border-color: rgba(255, 145, 48, 0.5);
+  background: #222;
+  box-shadow: 0 0 0 4px rgba(255, 145, 48, 0.1);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  outline: none;
+  height: 40px;
+}
+
+.search-bar input::placeholder {
+  color: #666;
+}
+
+.search-bar input:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.action-area {
+  display: flex;
+  align-items: center;
+}
+
+#sendButton {
+  background-color: #333; /* Default inactive state */
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0.6;
+}
+
+#sendButton.active {
+  background-color: #ffffff; /* Contrast against dark UI */
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+#sendButton.active:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+
+#sendButton img {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+#sendButton.active:active {
+  transform: scale(0.95);
+}
+
+/* Tooltip replacement (Simplified for mobile) */
+@media (max-width: 600px) {
+  .search-bar {
+    padding: 6px 8px 6px 16px;
+    border-radius: 16px;
+  }
+
+  .search-bar input {
+    font-size: 0.9rem;
+  }
+}

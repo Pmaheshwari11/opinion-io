@@ -1,0 +1,12 @@
+{
+  "randomCards": [
+    {
+      "heading": "How to use?",
+      "para": "Enter a topic like 'OnePlus 11R review' or 'Breaking Bad web series' to start your sentiment analysis."
+    },
+    {
+      "heading": "How It Works?",
+      "para": "We scrape real-time YouTube comments and use Google Gemini AI to summarize the global consensus."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+.chats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Generous spacing between message pairs */
+  padding: 20px 0;
+  overflow-wrap: break-word;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Base styles for the chat items to ensure they stay aligned */
+.user-chat-item,
+.bot-chat-item {
+  width: 100%;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Scrollbar for the chat area (Chrome/Safari) */
+.content-screen::-webkit-scrollbar {
+  width: 6px;
+}
+
+.content-screen::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.content-screen::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+.content-screen::-webkit-scrollbar-thumb:hover {
+  background: #ff9130; /* Your orange accent */
+}

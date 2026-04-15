@@ -1,0 +1,66 @@
+.item-card {
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* The "Glow" effect on hover */
+.item-card:hover {
+  background: #222222;
+  border-color: rgba(255, 145, 48, 0.4); /* Fades into your accent color */
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-content {
+  flex: 1;
+}
+
+.card-heading {
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #ffffff;
+}
+
+.card-para {
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  color: #a0a0a0;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.card-arrow {
+  color: #ff9130;
+  font-size: 1.2rem;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+  margin-left: 15px;
+}
+
+.item-card:hover .card-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+  .item-card {
+    padding: 15px;
+  }
+
+  .card-arrow {
+    display: none; /* Keep it simple on touch devices */
+  }
+}

@@ -1,0 +1,53 @@
+.navbar {
+  font-family: "Inter", "Nunito", sans-serif;
+  display: flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(10, 10, 10, 0.8); /* Matches bg-dark */
+  backdrop-filter: blur(10px); /* Glass effect */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.logo-text span {
+  color: #ff9130; /* The primary accent color from your home.css */
+}
+
+.badge {
+  background: rgba(255, 145, 48, 0.15);
+  color: #ff9130;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 145, 48, 0.3);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 1rem;
+    justify-content: center; /* Center logo on small screens */
+  }
+
+  .logo-text {
+    font-size: 1.25rem;
+  }
+}
